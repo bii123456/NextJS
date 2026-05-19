@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from 'next/image';
 
 export default function Home() {
   return (
@@ -13,13 +13,9 @@ export default function Home() {
           priority
         />
 
-        <h1 className="text-3xl font-bold text-black dark:text-white">
-          Hello Huy 😄
-        </h1>
+        <h1 className="text-3xl font-bold text-black dark:text-white">Hello Huy 😄</h1>
 
-        <p className="text-zinc-600 dark:text-zinc-400">
-          Welcome to your first NextJS app.
-        </p>
+        <p className="text-zinc-600 dark:text-zinc-400">Welcome to your first NextJS app.</p>
 
         <button className="rounded-full bg-black px-6 py-3 text-white transition hover:bg-zinc-800 dark:bg-white dark:text-black">
           Get Started
